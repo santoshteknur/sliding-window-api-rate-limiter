@@ -1,5 +1,7 @@
 # Sliding-window API rate limiter
 
+**Maintainer:** Santosh Teknur
+
 AI-assisted reserve lab, prepared in advance and published automatically after live generation was unavailable. This is an evergreen engineering example, not breaking release news.
 
 ## Design and limitations
